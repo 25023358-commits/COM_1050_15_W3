@@ -1,0 +1,109 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "e118deb6-1e1b-45cf-ad32-e4d78a3c3547",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2\n"
+     ]
+    }
+   ],
+   "source": [
+    "a= 7\n",
+    "b= 5\n",
+    "c= a-b\n",
+    "print(c)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "28e4be76-025d-4dd9-9742-e9b8d4caff70",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Thành phố:  Hà Nội  - Năm 2025\n"
+     ]
+    }
+   ],
+   "source": [
+    "\n",
+    "city = \"Hà Nội\"\n",
+    "year = 2025\n",
+    "print(\"Thành phố: \",city,\" - Năm\",year)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "f0127ab9-e5b8-4ee1-a05d-5a86819b660a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "1\n",
+      "3\n",
+      "6\n",
+      "10\n"
+     ]
+    }
+   ],
+   "source": [
+    "n = 4\n",
+    "t = 0\n",
+    "# vòng lặp\n",
+    "for i in range(1, n+1):\n",
+    "    t+=i\n",
+    "    print(t)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "639dd463-a0c1-4098-89c6-b2255428317a",
+   "metadata": {},
+   "source": [
+    "for x in numbers:\n",
+    "    if x%2 == 0:\n",
+    "    print(x, \"là số chẵn\")"
+   ]
+  },
+  {
+   "cell_type": "raw",
+   "id": "e4c51ce0-2ecc-4931-9673-6764195b3394",
+   "metadata": {},
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
